@@ -9,7 +9,7 @@ geometry: margin=1in
 fontsize: 11pt
 ---
 
-## Introduction
+## Introduction to Validity
 
 This lesson explores a seminal approach to construct validation introduced by **Campbell & Fiske (1959)**: the **Multitrait–Multimethod (MTMM) Matrix**. Their work formalized the ideas of **convergent** and **discriminant validity**, motivated the philosophical stance of **critical multiplism**, and highlighted how much “lives inside” any single correlation—namely, contributions from **trait**, **method**, and **error**.
 
@@ -296,7 +296,7 @@ The MTMM framework operationalizes **construct validation** by making visible th
 
 ---
 
-## References
+### References
 
 Campbell, D. T., & Fiske, D. W. (1959).  
 *Convergent and discriminant validation by the multitrait-multimethod matrix.*  
@@ -315,7 +315,7 @@ toc: true
 toc-depth: 3
 ---
 
-## Introduction
+## Introduction to Reliability and Validity in Research Design
 
 This lecture introduces two foundational concepts in research methodology: **reliability** and **validity**. While both are central to the quality of scientific measurement, they answer different questions. Reliability concerns **consistency**, whereas validity concerns **truth**—whether a measure actually captures what it claims to measure.
 
@@ -323,9 +323,9 @@ The session revisits familiar ideas, reframes others, and introduces new distinc
 
 ---
 
-## Reliability vs. Validity: Core Distinction
+### Reliability vs. Validity: Core Distinction
 
-### What Is Reliability?
+#### What Is Reliability?
 
 Reliability refers to the **degree of consistency or repeatability** in measurement. A reliable measure yields similar results when:
 
@@ -335,7 +335,7 @@ Reliability refers to the **degree of consistency or repeatability** in measurem
 
 In short, reliability asks: *Do we get similar answers each time we measure the same thing?*
 
-### What Is Validity?
+#### What Is Validity?
 
 Validity refers to the **degree to which a measure reflects the truth**. A valid measure accurately captures the construct it is intended to assess.
 
@@ -368,26 +368,26 @@ Without reliability, results are unstable. Without validity, results are meaning
 
 ---
 
-## Types of Reliability
+### Types of Reliability
 
 When researchers assess reliability, they typically focus on four major types.
 
 ---
 
-### Inter‑Rater (Inter‑Observer) Reliability
+#### Inter‑Rater (Inter‑Observer) Reliability
 
 Inter‑rater reliability concerns **agreement between multiple raters or observers**.
 
 This type of reliability is most relevant when researchers record or code observations, whether in naturalistic settings or laboratory environments.
 
-#### How It Is Calculated
+##### How It Is Calculated
 
 - **Categorical data:**  
   Percentage agreement between raters.
 - **Continuous data:**  
   Correlation between raters’ scores.
 
-#### Example: Inter‑Rater Reliability
+##### Example: Inter‑Rater Reliability
 
 Two raters evaluate five items.
 
@@ -401,18 +401,18 @@ Two raters evaluate five items.
 
 ---
 
-### Test–Retest Reliability
+#### Test–Retest Reliability
 
 Test–retest reliability evaluates **consistency across time**.
 
 The same measure is administered to the same participants at two different time points. High reliability is indicated by stable scores over time.
 
-#### Calculation
+##### Calculation
 
 - **Categorical variables:** Percentage agreement  
 - **Continuous variables:** Correlation between time points
 
-#### Example: Test–Retest Reliability
+##### Example: Test–Retest Reliability
 
 Participants are measured at Time 1 and Time 2.
 
@@ -421,11 +421,11 @@ Participants are measured at Time 1 and Time 2.
 
 ---
 
-### Parallel Forms Reliability
+#### Parallel Forms Reliability
 
 Parallel forms reliability involves creating **equivalent versions of a test**.
 
-#### Procedure
+##### Procedure
 
 1. Begin with a large pool of items.
 2. Divide items into separate forms:
@@ -435,7 +435,7 @@ Parallel forms reliability involves creating **equivalent versions of a test**.
 
 A person scoring 10 on Form A should score approximately 10 on Form B.
 
-#### Example: Parallel Forms
+##### Example: Parallel Forms
 
 Scores from Form 1 and Form 2 are compared across participants.
 
@@ -446,27 +446,27 @@ Parallel forms reliability is most common in **test construction** and is relati
 
 ---
 
-### Internal Consistency Reliability
+#### Internal Consistency Reliability
 
 Internal consistency examines **how well items within a single measure relate to one another**.
 
 This is the most common form of reliability reported in psychological research.
 
-#### Average Inter‑Item Correlation
+##### Average Inter‑Item Correlation
 
 - Compute correlations among all items.
 - Average the off‑diagonal correlations.
 
-#### Item–Total (Part–Whole) Correlations
+##### Item–Total (Part–Whole) Correlations
 
 - Correlate each item with the total score.
 - Average the resulting correlations.
 
-#### Cronbach’s Alpha
+##### Cronbach’s Alpha
 
 Cronbach’s alpha represents the **average of all possible split‑half reliabilities**.
 
-##### Conceptual Explanation
+###### Conceptual Explanation
 
 1. Split items into two halves.
 2. Correlate the two total scores.
@@ -485,7 +485,7 @@ Validity is more complex. It asks a harder question: *Are we measuring what we t
 
 ---
 
-## Types of Validity
+### Types of Validity
 
 Validity can be organized into two broad families:
 
@@ -494,9 +494,9 @@ Validity can be organized into two broad families:
 
 ---
 
-## Inference‑Based Validity
+#### Inference‑Based Validity
 
-### Internal Validity
+##### Internal Validity
 
 Internal validity asks whether the **study design** justifies the conclusions drawn.
 
@@ -506,7 +506,7 @@ Key questions include:
 - Were alternative explanations ruled out?
 - Did the study proceed as planned?
 
-### External Validity
+##### External Validity
 
 External validity concerns **generalizability**.
 
@@ -518,7 +518,7 @@ It asks whether findings extend:
 
 ---
 
-## Construct‑Based Validity
+#### Construct‑Based Validity
 
 Construct validity addresses whether a measure meaningfully represents the theoretical construct of interest.
 
@@ -526,15 +526,15 @@ It includes two main categories.
 
 ---
 
-### Translational Validity
+##### Translational Validity
 
 Translational validities involve subjective judgment.
 
-#### Face Validity
+##### Face Validity
 
 Does the measure *look like* it assesses the intended construct?
 
-#### Content Validity
+##### Content Validity
 
 Does the measure adequately sample the full domain of the construct?
 
@@ -543,26 +543,26 @@ A test of intelligence should capture multiple facets—not just a narrow slice.
 
 ---
 
-### Criterion Validity
+##### Criterion Validity
 
 Criterion validity assesses how a measure relates to other variables.
 
-#### Predictive Validity
+##### Predictive Validity
 
 Does the measure predict outcomes it should theoretically predict?
 
-#### Concurrent Validity
+##### Concurrent Validity
 
 Does the measure correlate with other established measures administered at the same time?
 
-#### Convergent Validity
+##### Convergent Validity
 
 Does the measure correlate with related constructs it should be associated with?
 
 Example:  
 An intelligence measure correlating with academic performance.
 
-#### Discriminant Validity
+##### Discriminant Validity
 
 Does the measure **not** correlate with constructs it should be unrelated to?
 
