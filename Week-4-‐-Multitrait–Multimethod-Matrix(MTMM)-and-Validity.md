@@ -1,14 +1,3 @@
----
-title: "Construct Validation Through the Multitrait–Multimethod Matrix(MTMM) Lens"
-subtitle: "A Narrative Based on Campbell & Fiske (1959)"
-author: "Prepared for teaching and reference use"
-date: "2026-01-27"
-toc: true
-toc-depth: 3
-geometry: margin=1in
-fontsize: 11pt
----
-
 ## Introduction to Validity
 
 This lesson explores a seminal approach to construct validation introduced by **Campbell & Fiske (1959)**: the **Multitrait–Multimethod (MTMM) Matrix**. Their work formalized the ideas of **convergent** and **discriminant validity**, motivated the philosophical stance of **critical multiplism**, and highlighted how much “lives inside” any single correlation—namely, contributions from **trait**, **method**, and **error**.
